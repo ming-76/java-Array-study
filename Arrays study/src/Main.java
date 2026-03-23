@@ -32,7 +32,7 @@ public class Main{
                 break;
             }
         }
-        int[] validArray = Arrays.copyOf(array1, i);
+        int[] validArray = Arrays.copyOf(array1, i);//此处可以自身复制，不需再额外定义辅助数组（自身复制前提是数组已经初始化）
         Arrays.sort(validArray);
         System.out.println("array1排序后:" + Arrays.toString(validArray));
 
